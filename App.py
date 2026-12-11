@@ -14,3 +14,15 @@ print("My first name is" + name + "My last name is" + last_name)
 prompt = int(input("What is your age"))
 age = 14
 print("my age is" + age)
+# boolean types
+# true or false
+sunnyOutside = True #/or false
+ClassInsession = True #/or false
+prompt1 = int(input ("Is class in session?"))
+prompt2 = int(input ("Is it sunny out side?"))
+print(f'class is in sessions {ClassInsession}')
+print(f'sunny outside? {sunnyOutside}')
+# float input
+prompt3 = input("what is the price of Bulls Ticket?")
+bullsTickets = 300.0
+print(f'the price of bullsTickets{bullsTickets}')
